@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Experience_Level__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+    Experience__c = 0,
+    &quot;Fresher&quot;,
+    IF(
+        Experience__c &lt;= 2,
+        &quot;Junior&quot;,
+        IF(
+            Experience__c &lt;= 5,
+            &quot;Mid-Level&quot;,
+            &quot;Senior&quot;
+        )
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Experience Level</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

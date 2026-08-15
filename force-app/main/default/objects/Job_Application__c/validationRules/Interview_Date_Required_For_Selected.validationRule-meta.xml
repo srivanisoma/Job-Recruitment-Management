@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interview_Date_Required_For_Selected</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+ISPICKVAL(Application_Status__c,&quot;Selected&quot;),
+ISBLANK(Interview_Date__c)
+)</errorConditionFormula>
+    <errorDisplayField>Interview_Date__c</errorDisplayField>
+    <errorMessage>Interview Date is required when the candidate is selected.</errorMessage>
+</ValidationRule>

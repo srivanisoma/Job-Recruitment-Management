@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Skills_Req_For_Experienced_Candidate</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    Experience__c &gt; 0,
+    ISBLANK(Skills__c)
+)</errorConditionFormula>
+    <errorDisplayField>Skills__c</errorDisplayField>
+    <errorMessage>Skills are required for experienced candidates.</errorMessage>
+</ValidationRule>
